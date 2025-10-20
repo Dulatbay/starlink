@@ -1,0 +1,46 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/500.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/roboto/400.css";
+@import "@fontsource/roboto/500.css";
+@import "@fontsource/roboto/700.css";
+
+:root {
+    --background: #ffffff;
+    --foreground: #171717;
+    --font-inter: "Inter", "Inter Fallback";
+    --font-roboto: "Roboto", "Roboto Fallback";
+}
+
+@theme inline {
+    --color-background: var(--background);
+    --color-foreground: var(--foreground);
+    --font-sans: var(--font-roboto);
+    --font-inter: var(--font-inter);
+}
+
+html {
+    font-family: var(--font-sans);
+    background: var(--background);
+    color: var(--foreground);
+}
+
+.link {
+    @apply text-[#5984FF] cursor-pointer;
+}
+
+@keyframes scroll {
+    0% {
+        transform: translateX(0%);
+    }
+    100% {
+        transform: translateX(-50%);
+    }
+}
+
+.animate-scroll {
+    display: inline-flex;
+    animation: scroll 15s linear infinite;
+}
